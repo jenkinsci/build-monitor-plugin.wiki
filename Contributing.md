@@ -124,4 +124,18 @@ If you'd like to use browsers other than PhantomJS to execute the [JavaScript te
 
 ## Commit messages
 
-## Versioning 
+As you might have already noticed, I prefer to automate boring and repetitive tasks and leave them to computers. One of such tasks is writing release notes. Have a look at the [release notes section](https://wiki.jenkins-ci.org/display/JENKINS/Build+Monitor+Plugin#BuildMonitorPlugin-Changelog%2Croadmap%2Cetc.) of the Jenkins Build Monitor Plugin Wiki. Rather than writing up all the changes there I prefer to use my commit messages to tell the story.
+
+In order to achieve this I found the following useful, and hope that you'll arrive at similar conclusion:
+* use imperative, present tense do describe **WHAT** your change achieves, **NOT HOW** you've done it (everyone can see how you've done it in git history). For example:
+
+```
+  GOOD: "Defects in Stapler shouldn't break the Build Monitor"
+  BAD:  "Using <st:bind var="..." value="..." /> rather than <st:bind value="..."/>"
+```
+
+## Useful materials
+
+* [Jenkins Plugin Tutorial](https://wiki.jenkins-ci.org/display/JENKINS/Plugin+tutorial)
+* [Writing a Hudson Plugin by Stephen Connolly](http://javaadventure.blogspot.co.uk/2008/01/writing-hudson-plug-in-part-1.html)
+* [Jelly Form Controls](https://wiki.jenkins-ci.org/display/JENKINS/Jelly+form+controls)
