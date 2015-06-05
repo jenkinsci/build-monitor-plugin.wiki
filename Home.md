@@ -20,3 +20,7 @@ If your Jenkins doesn't have access to the Update Centre (because it's behind a 
 ## What's new in version X?
 
 You'll find the change log and release notes together with all the builds published so far on the [Releases page](https://bitly.com/JBMReleases).
+
+## I want to submit a pull request. Where do I start?
+
+[[Development Guide]] is a good place to start.
