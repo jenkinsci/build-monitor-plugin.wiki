@@ -15,8 +15,8 @@ Have a question? Perhaps it's already been answered - check the [FAQ](https://gi
 
 You can grab the latest version of Build Monitor from your Jenkins Update Centre.
 
-If your Jenkins doesn't have access to the Update Centre (because it's behind a corporate firewall for example) you can download a build from the [Releases page](https://bitly.com/JBMReleases) and upload it manually using the plugin manager (go to `your.jenkins.host/pluginManager/advanced`).
+If your Jenkins doesn't have access to the Update Centre (because it's behind a corporate firewall for example) you can download a build from the [Releases page](https://bitly.com/JBMReleases) and upload it manually using the plugin manager (`jenkins.host/pluginManager/advanced`).
 
-## What's new in version x?
+## What's new in version X?
 
 You'll find the change log and release notes together with all the builds published so far on the [Releases page](https://bitly.com/JBMReleases).
