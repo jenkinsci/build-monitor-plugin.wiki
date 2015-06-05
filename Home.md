@@ -13,7 +13,7 @@ Have a question? Perhaps it's already been answered - check the [FAQ](https://gi
 
 ## How do I get it?
 
-You can grab the latest version of Build Monitor from your Jenkins' Update Centre.
+You can grab the latest version of Build Monitor from your Jenkins Update Centre.
 
 If your Jenkins doesn't have access to the Update Centre (because it's behind a corporate firewall for example) you can download a build from the [Releases page](https://bitly.com/JBMReleases) and upload it manually using the plugin manager (go to `your.jenkins.host/pluginManager/advanced`).
 
