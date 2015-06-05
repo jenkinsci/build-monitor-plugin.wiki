@@ -1,6 +1,7 @@
 ---
 #### Do you find Build Monitor useful? Support its development :)
 
+
 Give it a star! &#9733;
 
 Found a bug? Raise [an issue](https://github.com/jan-molak/jenkins-build-monitor-plugin/issues?state=open) or [submit a pull request](https://github.com/jan-molak/jenkins-build-monitor-plugin/wiki/Development-Guide).
