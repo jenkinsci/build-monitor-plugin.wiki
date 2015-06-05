@@ -8,6 +8,10 @@ You might also be interested in a [script](https://wiki.jenkins-ci.org/display/J
 
 Wouldn't it be great to know _what_ made your build fail? Well of course it would. Build Monitor supports [Jenkins Build Failure Analyzer Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Build+Failure+Analyzer) so get it, [teach it](https://wiki.jenkins-ci.org/display/JENKINS/Build+Failure+Analyzer#BuildFailureAnalyzer-Knowledgebase) and Build Monitor will tell you what the Failure Analyzer found out.
 
+### How do I know what tests failed the build?
+
+Install [Jenkins Build Failure Analyzer Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Build+Failure+Analyzer) and enable JUnit parsing in its configuration. This way failed test cases will be shown on the Build Monitor [automatically](https://github.com/jan-molak/jenkins-build-monitor-plugin/issues/99).
+
 ### I have too many jobs on one screen, what should I do?
 
 You have several options here:
