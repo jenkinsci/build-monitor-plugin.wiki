@@ -12,6 +12,10 @@ Wouldn't it be great to know _what_ made your build fail? Well of course it woul
 
 Install [Jenkins Build Failure Analyzer Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Build+Failure+Analyzer) and enable JUnit parsing in its configuration. This way failed test cases will be shown on the Build Monitor [automatically](https://github.com/jan-molak/jenkins-build-monitor-plugin/issues/99).
 
+### When should I mark a build as "unstable"?
+
+Have a look at [this article](http://smartcodeltd.co.uk/blog/2014/10/16/communicating-build-status-better-with-jenkins-and-the-build-monitor-plugin/).
+
 ### I have too many jobs on one screen, what should I do?
 
 You have several options here:
