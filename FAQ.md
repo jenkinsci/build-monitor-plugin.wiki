@@ -14,7 +14,7 @@ Install [Jenkins Build Failure Analyzer Plugin](https://wiki.jenkins-ci.org/disp
 
 ### When should I mark a build as "unstable"?
 
-Have a look at [this article](http://smartcodeltd.co.uk/blog/2014/10/16/communicating-build-status-better-with-jenkins-and-the-build-monitor-plugin/).
+Have a look at my article on "[Communicating build status better](http://smartcodeltd.co.uk/blog/2014/10/16/communicating-build-status-better-with-jenkins-and-the-build-monitor-plugin/)".
 
 ### I have too many jobs on one screen, what should I do?
 
