@@ -21,6 +21,8 @@ If your Jenkins doesn't have access to the Update Centre (because it's behind a 
 
 You'll find the change log and release notes together with all the builds published so far on the [Releases page](https://bitly.com/JBMReleases).
 
-## I want to submit a pull request. Where do I start?
+## I want to extend it. Where do I start?
 
-[[Development Guide]] is a good place to start.
+Start with the [[Development Guide]]. 
+
+If you think that a wider community could find what you have created useful - please consider submitting a [pull request](https://help.github.com/articles/using-pull-requests/)!
