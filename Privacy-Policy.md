@@ -6,7 +6,7 @@ Time is a rare commodity on any free open-source project, so it's crucial that w
 Imagine if the baseball players never knew their batting average, golfers did not keep track of their scores or customer service centres didn't measure how long customers were kept on hold.
 > *If you can’t measure something, you can’t understand it. If you can’t understand it - you can’t improve it.* <br />- Dr. H. J. Harrington
 
-To give us a better understanding of how Build Monitor performs for *you* and allow us to improve *your* experience, starting from version 1.6+build.167, Build Monitor gathers **anonymous** usage statistics using [Google Analytics](https://www.google.com/analytics/), a popular tool used by millions of websites all over the world.
+To give us a better understanding of how Build Monitor performs for *you* and allow us to improve *your* experience, **starting from version 1.6+build.167**, Build Monitor gathers **anonymous** usage statistics using [Google Analytics](https://www.google.com/analytics/), a popular tool used by millions of websites all over the world.
 
 This anonymous data helps us understand some basics about your installation:
 * what version of Build Monitor and Jenkins you use - so that we can focus on supporting the right things
