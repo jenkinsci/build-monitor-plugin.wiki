@@ -13,7 +13,7 @@ This anonymous data helps us understand some basics about your installation:
 * Build Monitor performance - so that we know what to optimise first
 * your screen resolution, type of web browser etc. - so that we know what constraints we have when improving the UI
 
-To protect your privacy, any communication between the Build Monitor dashboards and Google Analytics happens [securely over https](https://en.wikipedia.org/wiki/HTTPS) and the statistics gathered will only ever be used to improve the Build Monitor project. The information doesn't contain anything that identifies you or allows us to contact you.
+To protect your privacy, any communication between the Build Monitor dashboards and Google Analytics happens [securely over https](https://en.wikipedia.org/wiki/HTTPS). The data gathered doesn't contain anything that identifies you or allows us to contact you and will only ever be used to improve the Build Monitor project.
 
 However, if for whatever reason you are not able to help us out - you can **opt out at any time** using the "Manage Jenkins" configuration page.
 
