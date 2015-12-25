@@ -12,6 +12,7 @@ To execute a local build of this project you'll need to have following dependenc
 * **Maven 3**; I'm using 3.2.5 - http://maven.apache.org/
 * **Node.js** and **NPM**; I'm using node.js v0.10.12 and npm 1.2.32 to run the JavaScript tests - http://nodejs.org/
 * **PhantomJS**; I'm using 1.9.1 which you can get from http://phantomjs.org/, but it's possible to use other browsers as well. Read on :)
+* **Chrome** - the acceptance tests run using Chrome so you'll need both the [Chrome browser](https://www.google.com/chrome/browser/desktop/) and the [Chromedriver](https://sites.google.com/a/chromium.org/chromedriver/). If you're using [Homebrew](http://brew.sh/) you can install chromedriver by running `brew install chromedriver`
 
 ### Forking Build Monitor on Github
 
