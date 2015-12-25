@@ -8,8 +8,8 @@ This humble guide describes how to set up your development environment to build 
 
 To execute a local build of this project you'll need to have following dependencies installed and available on your `$PATH`:
 * **Git** - [Github Guide to Installing Git](https://help.github.com/articles/set-up-git) is a good source of information
-* **Java JDK 6**; I'm using the default one which ships with Mac - 1.6.0_33
-* **Maven 3**; I'm using 3.0.5 - http://maven.apache.org/
+* **Java JDK 6** - I use Oracle Java 6 64 bit with [jenv](http://www.jenv.be/) on my Mac (Jenkins Core versions older than [1.612](http://jenkins-ci.org/changelog#v1.612) and [1.625.1 LTS](http://jenkins-ci.org/changelog-stable#v1.625.1) require Java 6). 
+* **Maven 3**; I'm using 3.2.5 - http://maven.apache.org/
 * **Node.js** and **NPM**; I'm using node.js v0.10.12 and npm 1.2.32 to run the JavaScript tests - http://nodejs.org/
 * **PhantomJS**; I'm using 1.9.1 which you can get from http://phantomjs.org/, but it's possible to use other browsers as well. Read on :)
 
