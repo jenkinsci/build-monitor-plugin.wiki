@@ -8,11 +8,11 @@ This humble guide describes how to set up your development environment to build 
 
 To execute a local build of this project you'll need to have following dependencies installed and available on your `$PATH`:
 * **Git** - [Github Guide to Installing Git](https://help.github.com/articles/set-up-git) is a good source of information
-* **Java JDK 6** - I use Oracle Java 6 64 bit with [jenv](http://www.jenv.be/) on my Mac (Jenkins Core versions older than [1.612](http://jenkins-ci.org/changelog#v1.612) and [1.625.1 LTS](http://jenkins-ci.org/changelog-stable#v1.625.1) require Java 6). 
+* **Java JDK 7** - I use Oracle Java 7 64 bit with [jenv](http://www.jenv.be/) on my Mac (Jenkins Core versions older than [1.612](http://jenkins-ci.org/changelog#v1.612) and [1.625.1 LTS](http://jenkins-ci.org/changelog-stable#v1.625.1) require Java 6), but the [acceptance tests](https://github.com/jan-molak/jenkins-build-monitor-plugin/tree/master/build-monitor-acceptance) are written in Java 7
 * **Maven 3**; I'm using 3.2.5 - http://maven.apache.org/
-* **Node.js** and **NPM**; I'm using node.js v0.10.12 and npm 1.2.32 to run the JavaScript tests - http://nodejs.org/
-* **PhantomJS**; I'm using 1.9.1 which you can get from http://phantomjs.org/, but it's possible to use other browsers as well. Read on :)
-* **Chrome** - the acceptance tests run using Chrome so you'll need both the [Chrome browser](https://www.google.com/chrome/browser/desktop/) and the [Chromedriver](https://sites.google.com/a/chromium.org/chromedriver/). If you're using [Homebrew](http://brew.sh/) you can install chromedriver by running `brew install chromedriver`
+* **Node.js** and **NPM**; I'm using node.js v4.4.5 and npm 2.15.5 to run the JavaScript tests - http://nodejs.org/
+* **PhantomJS**; I'm using 1.9.8 which you can get from http://phantomjs.org/, but it's possible to use other browsers as well. Read on :)
+* **Chrome** - the acceptance tests run using Firefox so you'll need both the [Chrome browser](https://www.google.com/chrome/browser/desktop/) and the [Chromedriver](https://sites.google.com/a/chromium.org/chromedriver/). If you're using [Homebrew](http://brew.sh/) you can install chromedriver by running `brew install chromedriver`
 
 ### Forking Build Monitor on Github
 
@@ -94,6 +94,9 @@ mvn clean test
 mvn clean package
   - creates a *.hpi package that can be uploaded to a standalone Jenkins instance for testing purposes
 
+mvn clean verify
+  - executes end-to-end acceptance tests, deploying the *.hpi package to a Jenkins server that's downloaded, configured and managed for you by the mini test framework I wrote (it uses [Serenity BDD](http://serenity-bdd.info/docs/serenity/) under the hood)
+
 npm test         
   - starts Karma server in auto-test mode, which means that JavaScript tests will be executed
     whenever any of the JavaScript files changes
@@ -104,8 +107,8 @@ npm test
 You'll probably like to do some [exploratory testing](http://en.wikipedia.org/wiki/Exploratory_testing) before submitting your pull request. This project comes with an embedded Jenkins server which you can start by issuing the following command:
 
 ```
-mvn hpi:run      
-  - starts embedded Jenkins, so you can experiment with the plugin by navigating to
+./run
+  - executes a shell script that starts an embedded Jenkins, so you can experiment with the plugin by navigating to
     http://localhost:8080/
 ```
 
