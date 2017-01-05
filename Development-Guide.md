@@ -72,7 +72,7 @@ With Maven set up you can move onto setting up the project workspace:
 git clone git@github.com:<github username>/jenkins-build-monitor-plugin.git
 
 # Go to the project workspace:
-cd jenkins-build-monitor-plugin
+cd jenkins-build-monitor-plugin/build-monitor-plugin/
 
 # Add the main Jenkins Build Monitor Plugin repository as an upstream remote to your clone:
 git remote add upstream https://github.com/jan-molak/jenkins-build-monitor-plugin
