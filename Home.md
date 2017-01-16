@@ -7,7 +7,6 @@ It easily accommodates different computer screen sizes and is ideal as an Extrem
 
 Have a question? Perhaps it's already been answered - check the [FAQ](https://github.com/jan-molak/jenkins-build-monitor-plugin/wiki/FAQ).
 
-[![Acceptance Tests Status](https://saucelabs.com/buildstatus/build-monitor)](https://saucelabs.com/u/build-monitor)
 [![Stories in Backlog](https://badge.waffle.io/jan-molak/jenkins-build-monitor-plugin.png?label=backlog&title=Backlog)](https://waffle.io/jan-molak/jenkins-build-monitor-plugin)
 
 ## How do I get it?
