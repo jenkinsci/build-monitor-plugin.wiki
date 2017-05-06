@@ -116,15 +116,15 @@ You'll probably like to do some [exploratory testing](http://en.wikipedia.org/wi
 
 ### Backend 
 
-[The backend](https://github.com/jan-molak/jenkins-build-monitor-plugin/tree/master/src/main/java/com/smartcodeltd/jenkinsci/plugins/buildmonitor) is built in Java and has been test-driven using JUnit and [a little DSL I wrote](https://github.com/jan-molak/jenkins-build-monitor-plugin/tree/master/src/test/java/com/smartcodeltd/jenkinsci/plugins/buildmonitor/viewmodel/syntacticsugar) to make testing Jenkins plugins easier and less brittle.
+[The backend](https://github.com/jan-molak/jenkins-build-monitor-plugin/tree/master/build-monitor-plugin/src/main/java/com/smartcodeltd/jenkinsci/plugins/buildmonitor) is built in Java and has been test-driven using JUnit and [a little DSL I wrote](https://github.com/jan-molak/jenkins-build-monitor-plugin/tree/master/build-monitor-plugin/src/test/java/com/smartcodeltd/jenkinsci/plugins/buildmonitor/viewmodel/syntacticsugar) to make testing Jenkins plugins easier and less brittle.
 
-If you'd like to extend the backend part of the plugin you'd probably like to start with familiarising yourself with [the JUnit tests](https://github.com/jan-molak/jenkins-build-monitor-plugin/tree/master/src/test/java/com/smartcodeltd/jenkinsci/plugins/buildmonitor).
+If you'd like to extend the backend part of the plugin you'd probably like to start with familiarising yourself with [the JUnit tests](https://github.com/jan-molak/jenkins-build-monitor-plugin/tree/master/build-monitor-plugin/src/test/java/com/smartcodeltd/jenkinsci/plugins/buildmonitor).
 
 ### Frontend
 
-[The frontend](https://github.com/jan-molak/jenkins-build-monitor-plugin/tree/master/src/main/webapp) is built in JavaScript and [AngularJS](http://angularjs.org/) and has been test-driven using [Jasmine](http://pivotal.github.io/jasmine/) and [Karma Runner](http://karma-runner.github.io/).
+[The frontend](https://github.com/jan-molak/jenkins-build-monitor-plugin/tree/master/build-monitor-plugin/src/main/webapp) is built in JavaScript and [AngularJS](http://angularjs.org/) and has been test-driven using [Jasmine](http://pivotal.github.io/jasmine/) and [Karma Runner](http://karma-runner.github.io/).
 
-If you'd like to use browsers other than PhantomJS to execute the [JavaScript tests](https://github.com/jan-molak/jenkins-build-monitor-plugin/tree/master/src/test/javascript) you can specify those in [src/test/resources/karma.conf.js](https://github.com/jan-molak/jenkins-build-monitor-plugin/blob/master/src/test/resources/karma.conf.js).
+If you'd like to use browsers other than PhantomJS to execute the [JavaScript tests](https://github.com/jan-molak/jenkins-build-monitor-plugin/tree/master/build-monitor-plugin/src/test/javascript) you can specify those in [src/test/resources/karma.conf.js](https://github.com/jan-molak/jenkins-build-monitor-plugin/blob/master/build-monitor-plugin/src/test/resources/karma.conf.js).
 
 ## Commit messages
 
